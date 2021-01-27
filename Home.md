@@ -1,1 +1,1 @@
-Willkommen zum inSPEYERed Trello Power-Up Wiki ;)
+Willkommen zum inSPEYERed Trello Power-Up Wiki 🥳
