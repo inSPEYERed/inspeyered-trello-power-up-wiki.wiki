@@ -13,14 +13,14 @@ Blog-Beiträge zu schreiben ist jetzt ein Kinderspiel 😊
 Du kannst ab sofort die archivierten Kernteamsitzungen aufrufen. So können wir die Kernteamsitzungen-Liste schlank halten und sehen nicht alle alten Protokolle, können sie wegen Archivierungszwecken aber weiterhin aufrufen.
 
 <p align="center">
-  <img src="assets/archivierte-protokolle.jpg" width="100%">
+  <img src="assets/archivierte-protokolle.jpg" width="50%">
 </p>
 
 ### 📃 README Modal
 Mit dem README Modal werdet ihr über neue Features informiert. Öffnet sich bei neuen Features nur jeweils einmal für jedes Trello Board-Mitglied.
 
 <p align="center">
-  <img src="assets/readme-modal.jpg" width="100%">
+  <img src="assets/readme-modal.jpg" width="50%">
 </p>
 
 ### 💬 Feedback Modal
@@ -28,7 +28,7 @@ Ich freue mich über Feedback zum inSPEYERed Trello Power-up.<br>
 Klicke dazu im Board oben rechts auf 💬.
 
 <p align="center">
-  <img src="assets/feedback-modal.jpg" width="100%">
+  <img src="assets/feedback-modal.jpg" width="50%">
 </p>
 
 
