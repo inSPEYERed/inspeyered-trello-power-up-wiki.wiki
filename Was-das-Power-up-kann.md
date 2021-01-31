@@ -36,7 +36,7 @@ Klicke dazu im Board oben rechts auf 💬.
 In besonders dringlichen Fällen kannst du direkt von einer Karte aus einen Hinweis in die inSPEYERed Telegram-Gruppe schicken. Bitte nicht überbeanspruchen.
 
 <p align="center">
-  <img src="assets/telegram-popup.jpg" width="100%">
+  <img src="assets/telegram-popup.jpg" width="50%">
 </p>
 
 ### 🌀 Geheimes Feature
