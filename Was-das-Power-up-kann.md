@@ -10,7 +10,7 @@ Blog-Beiträge zu schreiben ist jetzt ein Kinderspiel 😊
 </p>
 
 ### 💼 Archivierte Protokolle
-Du kannst ab sofort die archivierten Kernteamsitzungen aufrufen. So können wir die Kernteamsitzungen-Liste schlank halten und sehen nicht ständig die alten Protokolle. Wegen Archivierungszwecken können sie nun aber weiterhin einfach aufgerufen werden.
+Du kannst ab sofort die archivierten Kernteamsitzungen aufrufen. So können wir die Kernteamsitzungen-Liste schlank halten und sehen nicht ständig die alten Protokolle.
 
 <p align="center">
   <img src="assets/archivierte-protokolle.jpg" width="50%">
