@@ -6,21 +6,21 @@ Klicke oben rechts im Trello-Board auf ✍, um zu WordPress zu gelangen. Du wirs
 Blog-Beiträge zu schreiben ist jetzt ein Kinderspiel 😊
 
 <p align="center">
-  <img src="/assets/readme/wordpress-sso.jpg" width="100%">
+  <img src="assets/readme/wordpress-sso.jpg" width="100%">
 </p>
 
 ### 💼 Archivierte Protokolle
 Du kannst ab sofort die archivierten Kernteamsitzungen aufrufen. So können wir die Kernteamsitzungen-Liste schlank halten und sehen nicht alle alten Protokolle, können sie wegen Archivierungszwecken aber weiterhin aufrufen.
 
 <p align="center">
-  <img src="/assets/readme/archivierte-protokolle.jpg" width="100%">
+  <img src="assets/readme/archivierte-protokolle.jpg" width="100%">
 </p>
 
 ### 📃 README Modal
 Mit dem README Modal werdet ihr über neue Features informiert. Öffnet sich bei neuen Features nur jeweils einmal für jedes Trello Board-Mitglied.
 
 <p align="center">
-  <img src="/assets/readme/readme-modal.jpg" width="100%">
+  <img src="assets/readme/readme-modal.jpg" width="100%">
 </p>
 
 ### 💬 Feedback Modal
@@ -28,7 +28,7 @@ Ich freue mich über Feedback zum inSPEYERed Trello Power-up.<br>
 Klicke dazu im Board oben rechts auf 💬.
 
 <p align="center">
-  <img src="/assets/readme/feedback-modal.jpg" width="100%">
+  <img src="assets/readme/feedback-modal.jpg" width="100%">
 </p>
 
 
@@ -36,7 +36,7 @@ Klicke dazu im Board oben rechts auf 💬.
 In besonders dringlichen Fällen kannst du direkt von einer Karte aus einen Hinweis in die inSPEYERed Telegram-Gruppe schicken. Bitte nicht überbeanspruchen.
 
 <p align="center">
-  <img src="/assets/readme/telegram-popup.jpg" width="100%">
+  <img src="assets/readme/telegram-popup.jpg" width="100%">
 </p>
 
 ### 🌀 Geheimes Feature
