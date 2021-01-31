@@ -49,4 +49,4 @@ Die folgenden Themen sind zukünftig angedacht und momentan in Bewertung oder so
 
 ### 💡 Miro Integration
 Füge ganz einfach ein Miro-Board hinzu und bearbeite es direkt in Trello!<br>
-Ich bastle gerade an einer Mir-Integration in das Trello-Board. Leider ist Miro sehr teuer, weshalb ich zunächst mit dem Sales Team von Miro besprechen werde, ob es für uns nicht eine spezielles Angebot für sehr kleine Vereine gibt. (Miro hat zwar bis zu 50% Vergünstigung für Non-profit organizations (NPOs), aber leider ist das dann immer noch zu teuer...)
+Ich bastle gerade an einer Miro-Integration in das Trello-Board. Leider ist Miro sehr teuer, weshalb ich zunächst mit dem Sales Team von Miro besprechen werde, ob es für uns nicht ein spezielles Angebot für kleine Vereine gibt. (Miro hat zwar bis zu 50% Vergünstigung für Non-profit organizations (NPOs), aber leider ist das dann immer noch zu teuer...)
